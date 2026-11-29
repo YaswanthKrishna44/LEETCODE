@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0090-subsets-ii) |
+| [0191-number-of-1-bits](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0231-power-of-two) |
 | [1386-cinema-seat-allocation](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -551,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0053-maximum-subarray) |
+| [0191-number-of-1-bits](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0191-number-of-1-bits) |
 ## Quicksort
 |  |
 | ------- |
