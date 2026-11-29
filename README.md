@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0216-combination-sum-iii) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0231-power-of-two) |
 | [1386-cinema-seat-allocation](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1386-cinema-seat-allocation) |
