@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3904-smallest-stable-index-ii) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Math
 |  |
 | ------- |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3731-find-missing-elements) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -528,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Binary Indexed Tree
 |  |
 | ------- |
