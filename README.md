@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1043-partition-array-for-maximum-sum](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1248-count-number-of-nice-subarrays) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0322-coin-change) |
+| [0994-rotting-oranges](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Hash Table
 |  |
@@ -561,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0079-word-search) |
 | [0931-minimum-falling-path-sum](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
+| [0994-rotting-oranges](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1463-cherry-pickup-ii](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1463-cherry-pickup-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/YaswanthKrishna44/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
